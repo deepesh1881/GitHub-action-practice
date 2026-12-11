@@ -1,5 +1,5 @@
-Github Action Practice
+# Github Action Practice
 
-# Here I will practice Github Action
+## Here I will practice Github Action
 
-## For internal uses
+For internal uses only
